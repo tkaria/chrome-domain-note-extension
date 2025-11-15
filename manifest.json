@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Domain Portfolio Manager",
+  "version": "1.0",
+  "description": "Quickly add domains to your Google Sheet portfolio",
+  "permissions": [
+    "activeTab",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://sheets.googleapis.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "oauth2": {
+    "client_id": "813511131845-g2pr1v5m3p1uemnqusq7nmf7v4o9rbk0.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/spreadsheets"
+    ]
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
